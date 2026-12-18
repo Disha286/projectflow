@@ -1,4 +1,4 @@
-# ProjectFlow 🚀
+# ProjectFlow 
 
 A full-stack Project Management SaaS built with the MERN stack.
 Inspired by Jira + Linear + Notion.
